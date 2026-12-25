@@ -1,0 +1,10 @@
+.DS_Store
+*.vcd
+*.wlf
+*.qws
+*.sof
+*.pof
+db/
+incremental_db/
+output_files/
+simulation/
